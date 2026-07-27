@@ -1,0 +1,6 @@
+Data Preprocessing Summary
+Loaded the jewellery dataset.
+Checked dataset structure and data types.
+Handled missing values.
+Removed duplicate records.
+Converted the date column and saved the cleaned dataset.
